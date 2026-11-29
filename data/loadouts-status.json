@@ -1,1 +1,1 @@
-{"formatVersion":1,"ok":false,"checkedAt":"2026-11-29T06:11:44.254854+00:00","failed":[{"key":"10145/hero_best_partner","error":"ValueError"}],"intervalSeconds":7200}
+{"formatVersion":1,"ok":true,"checkedAt":"2026-11-29T06:43:26.471547+00:00","sha256":"32a5113a6d87dfb454f3dc7690e4cde8010cb136f41f300c4f6b9904a1a5a5bf","champions":144,"records":1012,"intervalSeconds":7200}

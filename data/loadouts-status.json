@@ -1,1 +1,1 @@
-{"formatVersion":1,"ok":true,"checkedAt":"2026-11-29T11:36:35.916861+00:00","sha256":"664b5cef40a4b624519369c397545e42964f91562d5e6164e9bb2c30396ac379","champions":144,"records":1012,"intervalSeconds":7200}
+{"formatVersion":1,"ok":false,"checkedAt":"2026-11-29T14:02:35.196598+00:00","failed":[{"key":"10145/hero_equip_rune","error":"ValueError"}],"intervalSeconds":7200}

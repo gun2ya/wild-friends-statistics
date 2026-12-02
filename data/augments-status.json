@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
   "ok": true,
-  "checkedAt": "2026-12-01T04:50:05.897352+00:00",
-  "sha256": "1417836b1ac6a2417c71d9e88f13edeb82f895dd1c999ba393f05c57e6a00c11",
+  "checkedAt": "2026-12-02T00:03:10.671263+00:00",
+  "sha256": "f60ac0d477aaf81ac42818ab59da1140b3a192359e815a7ae4e03d8eed32faa0",
   "coverage": {
     "expectedChampions": 143,
     "champions": 143,

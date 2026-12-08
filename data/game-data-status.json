@@ -1,1 +1,1 @@
-{"champions":144,"checkedAt":"2026-12-07T20:30:16.215456+00:00","formatVersion":1,"intervalSeconds":21600,"ok":true,"records":146,"sha256":"12bfcff376309a8d357f917c9dfd1a161c4fe3cbc4c571f093ea686a99cc526e"}
+{"checkedAt":"2026-12-08T03:03:01.867927+00:00","failed":[{"error":"URLError","key":"10067"},{"error":"URLError","key":"10083"},{"error":"URLError","key":"10088"}],"formatVersion":1,"intervalSeconds":21600,"ok":false}

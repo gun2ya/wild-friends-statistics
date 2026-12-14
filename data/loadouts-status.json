@@ -1,1 +1,1 @@
-{"formatVersion":1,"ok":false,"checkedAt":"2026-12-14T01:22:14.887405+00:00","failed":[{"key":"runes","error":"URLError"}],"intervalSeconds":7200}
+{"formatVersion":1,"ok":true,"checkedAt":"2026-12-14T01:53:51.082155+00:00","sha256":"b12140492b384ed4d7b4836bb6af35272ef2d9458d55d4bc6ee811d4b98baf89","champions":144,"records":1012,"intervalSeconds":7200}

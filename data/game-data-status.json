@@ -1,1 +1,1 @@
-{"checkedAt":"2026-12-21T10:23:53.993278+00:00","failed":[{"error":"URLError","key":"10006"},{"error":"URLError","key":"10025"},{"error":"URLError","key":"10035"}],"formatVersion":1,"intervalSeconds":21600,"ok":false}
+{"checkedAt":"2026-12-21T10:55:39.386542+00:00","failed":[{"error":"URLError","key":"10037"},{"error":"URLError","key":"10047"}],"formatVersion":1,"intervalSeconds":21600,"ok":false}

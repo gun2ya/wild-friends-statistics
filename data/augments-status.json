@@ -1,6 +1,13 @@
 {
   "formatVersion": 1,
-  "ok": false,
-  "checkedAt": "2026-12-25T06:26:24.265247+00:00",
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+  "ok": true,
+  "checkedAt": "2026-12-25T14:58:46.244244+00:00",
+  "sha256": "5e6efe9f1c1f0a70ee348684a7dc297f6bf9d501da2fcaaf25f35e31159a0464",
+  "coverage": {
+    "expectedChampions": 143,
+    "champions": 143,
+    "groups": 572,
+    "summaries": 143
+  },
+  "partialFailures": []
 }

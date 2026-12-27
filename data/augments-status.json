@@ -1,13 +1,6 @@
 {
   "formatVersion": 1,
-  "ok": true,
-  "checkedAt": "2026-12-27T13:40:54.106240+00:00",
-  "sha256": "54cb800e0fc233ff68d53553ca97b1cd19df84f830ac555d2a25b01d83fe08de",
-  "coverage": {
-    "expectedChampions": 143,
-    "champions": 143,
-    "groups": 572,
-    "summaries": 143
-  },
-  "partialFailures": []
+  "ok": false,
+  "checkedAt": "2026-12-27T19:05:52.059002+00:00",
+  "error": "<urlopen error timed out>"
 }

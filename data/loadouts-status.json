@@ -1,1 +1,1 @@
-{"formatVersion":1,"ok":true,"checkedAt":"2027-01-02T00:41:47.847672+00:00","sha256":"f6b804d04c9ebebd244c086967d8b369ba0cee7a75ddb35146fc178f26b515d0","champions":144,"records":1012,"intervalSeconds":7200}
+{"formatVersion":1,"ok":false,"checkedAt":"2027-01-02T07:14:12.492936+00:00","failed":[{"key":"spells","error":"URLError"}],"intervalSeconds":7200}
